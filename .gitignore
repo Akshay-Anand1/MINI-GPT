@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+venv/
+outputs/checkpoint.pt
+.DS_Store
+*.egg-info/
+.pytest_cache/
